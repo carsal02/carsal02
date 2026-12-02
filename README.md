@@ -31,5 +31,3 @@ Looking for AI Engineer roles where I can turn ideas into working, reusable prot
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Carlota_Salazar_Martín-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/carlota-salazar-mart%C3%ADn-5476252b5/)
 [![Email](https://img.shields.io/badge/Email-carsal02%40ucm.es-D14836?logo=gmail&logoColor=white)](mailto:carsal02@ucm.es)
-
-⚡ Fun fact: I got phished on my first day at work, and it turned me into a cybersecurity fan 😅
